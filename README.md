@@ -1,12 +1,14 @@
 # Hackathon CGDF – Acesso à Informação (Detecção de Dados Pessoais)
 
-Solução para identificar automaticamente pedidos de acesso à informação classificados como públicos que contenham dados pessoais (ex.: CPF, RG, e-mail, telefone e outros identificadores), apoiando a triagem e prevenindo divulgação indevida.
-
-## Status
-Em desenvolvimento (fase de inscrição).
+**Linguagem:** Python 3.9+  
+Solução para identificar automaticamente pedidos de acesso à informação marcados como públicos que contenham dados pessoais
+(ex.: CPF, e-mail, telefone, RG), apoiando a triagem e prevenindo divulgação indevida.
 
 ## Como executar
-Será disponibilizado na entrega final.
 
-## Autor
-Wanderson Oliveira
+### 1) Criar ambiente e instalar dependências
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# Linux/Mac: source .venv/bin/activate
+pip install -r requirements.txt
