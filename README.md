@@ -1,8 +1,11 @@
 # Hackathon CGDF – Acesso à Informação (Detecção de Dados Pessoais)
 
-**Linguagem:** Python 3.9+  
+**Linguagem:** Python 3.9+
+
 Solução para identificar automaticamente pedidos de acesso à informação marcados como públicos que contenham dados pessoais
 (ex.: CPF, e-mail, telefone, RG), apoiando a triagem e prevenindo divulgação indevida.
+
+---
 
 ## Como executar
 
