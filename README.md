@@ -12,6 +12,6 @@ Solução para identificar automaticamente pedidos de acesso à informação mar
 ### 1) Criar ambiente e instalar dependências
 ```bash
 python -m venv .venv
-# Windows: .venv\Scripts\activate
+# Windows (PowerShell): .\.venv\Scripts\Activate.ps1
 # Linux/Mac: source .venv/bin/activate
 pip install -r requirements.txt
